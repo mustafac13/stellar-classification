@@ -1,0 +1,6 @@
+.venv/
+star_classification.csv
+executed.ipynb
+__pycache__/
+.ipynb_checkpoints/
+section6.json
