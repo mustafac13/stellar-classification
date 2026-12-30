@@ -44,6 +44,6 @@ A full run took about an hour on my laptop, nearly all of it the tuning step.
 
 ## About this version
 
-This was my final project for a university machine learning course in May 2026. In December 2026 I used Claude to tidy it, correct a few sentences that didn't match the numbers, rerun it from start to finish and add the test without redshift. The original scores came out the same.
+This was my final project for a university machine learning course in May 2026. No AI was used for the original code or writing. In December 2026 I used Claude to tidy it, correct a few sentences that didn't match the numbers, rerun it from start to finish and add the test without redshift. The original scores came out the same.
 
 Data: fedesoriano (January 2022), Stellar Classification Dataset - SDSS17, from the Sloan Digital Sky Survey.
